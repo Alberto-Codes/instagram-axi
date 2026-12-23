@@ -1,0 +1,43 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, original audio (fx_map)",
+  "cookies": false
+ },
+ "graph_v23_no_token": {
+  "endpoint": "https://graph.facebook.com/v23.0/instagram_oembed",
+  "status": 200,
+  "response": {
+   "version": "1.0",
+   "provider_name": "Instagram",
+   "provider_url": "https://www.instagram.com/",
+   "type": "rich",
+   "width": 658,
+   "html": "<6441 characters of blockquote HTML>"
+  }
+ },
+ "www_api_v1": {
+  "endpoint": "https://www.instagram.com/api/v1/oembed/",
+  "status": 200,
+  "response": {
+   "version": "1.0",
+   "title": "Along a quiet bend in our model river, we found a new species of lantern with a silver frame and two glass wings as two lanterns float past a painted bridge at dusk. One lamp casts a golden trail over deep water. 🏮\n\n#RiverLantern is on @fx_reef and @fx_bay.",
+   "author_name": "fx_map",
+   "author_url": "https://www.instagram.com/fx_map",
+   "author_id": 9000000000000157,
+   "media_id": "9000000000000117_9000000000000157",
+   "provider_name": "Instagram",
+   "provider_url": "https://www.instagram.com",
+   "type": "rich",
+   "width": 658,
+   "height": null,
+   "html": "<6970 characters of blockquote HTML>",
+   "thumbnail_url": "https://media.invalid/removed",
+   "thumbnail_width": 640,
+   "thumbnail_height": 1137
+  }
+ }
+}

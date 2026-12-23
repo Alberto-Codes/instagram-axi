@@ -1,0 +1,155 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 5 images only (fx_sky)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/p/FX_Post_009/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/p/FX_Post_009/embed/captioned/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "type": "GraphSidecar",
+   "shortcode": "FX_Post_009",
+   "copyright_blocked": false
+  },
+  "gql_data": {
+   "shortcode_media": {
+    "__typename": "GraphSidecar",
+    "id": "9000000000000124",
+    "shortcode": "FX_Post_009",
+    "is_video": false,
+    "display_url": "https://media.invalid/removed",
+    "dimensions": {
+     "height": 1440,
+     "width": 1440
+    },
+    "accessibility_caption": null,
+    "edge_media_to_caption": {
+     "edges": [
+      {
+       "node": {
+        "text": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight"
+       }
+      }
+     ]
+    },
+    "edge_media_to_comment": {
+     "count": 2245
+    },
+    "edge_liked_by": {
+     "count": 623556
+    },
+    "owner": {
+     "id": "9000000000000155",
+     "username": "fx_sky",
+     "is_verified": true,
+     "profile_pic_url": "https://media.invalid/removed",
+     "edge_followed_by": {
+      "count": 104337348
+     }
+    },
+    "edge_sidecar_to_children": {
+     "edges": [
+      {
+       "node": {
+        "id": "9000000000000121",
+        "shortcode": "FX_Post_007",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1440,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000155",
+         "username": "fx_sky"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000119",
+        "shortcode": "FX_Post_004",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1440,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000155",
+         "username": "fx_sky"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000123",
+        "shortcode": "FX_Post_008",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1440,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000155",
+         "username": "fx_sky"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000122",
+        "shortcode": "FX_Post_005",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1440,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000155",
+         "username": "fx_sky"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000120",
+        "shortcode": "FX_Post_006",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1440,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000155",
+         "username": "fx_sky"
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "visible": {
+  "username": "fx_sky",
+  "verified_badge": true,
+  "social_proof": "623,556 likes",
+  "caption": "fx_sky",
+  "comments_link": "View all 2,245 comments"
+ }
+}

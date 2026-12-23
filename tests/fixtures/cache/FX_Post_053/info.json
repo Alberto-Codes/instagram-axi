@@ -1,0 +1,123 @@
+{
+ "_fixture": "a constructed info.json of a carousel of 15 images, without media URLs; only the first entry keeps the comments that each entry repeats",
+ "id": "FX_Post_053",
+ "_type": "playlist",
+ "title": "Post by fx_guest_093",
+ "description": "A paper castle\nBy Demo Canvas\n\nExplore its hidden doors.",
+ "uploader": "Demo Canvas",
+ "channel": "fx_guest_093",
+ "timestamp": 1794489467,
+ "upload_date": "20261112",
+ "like_count": 5920,
+ "comment_count": 50,
+ "webpage_url": "https://www.instagram.com/p/FX_Post_053/",
+ "entries": [
+  {
+   "id": "FX_Post_038",
+   "comments": [
+    {
+     "author": "fx_guest_109",
+     "text": "彩り 59 🎨",
+     "like_count": 1,
+     "timestamp": 1794567443
+    },
+    {
+     "author": "fx_guest_032",
+     "text": "I like panel 95!",
+     "like_count": 0,
+     "timestamp": 1794559198
+    },
+    {
+     "author": "fx_guest_071",
+     "text": "I like panel 28!",
+     "like_count": 2,
+     "timestamp": 1794553389
+    },
+    {
+     "author": "fx_guest_105",
+     "text": "I like panel 68!",
+     "like_count": 1,
+     "timestamp": 1794538009
+    },
+    {
+     "author": "fx_guest_016",
+     "text": "I like panel 53!",
+     "like_count": 0,
+     "timestamp": 1794537692
+    },
+    {
+     "author": "fx_guest_114",
+     "text": "I like panel 31!",
+     "like_count": 0,
+     "timestamp": 1794535523
+    },
+    {
+     "author": "fx_guest_097",
+     "text": "彩り 64 🎨",
+     "like_count": 0,
+     "timestamp": 1794533080
+    },
+    {
+     "author": "fx_guest_000",
+     "text": "彩り 79 🎨",
+     "like_count": 1,
+     "timestamp": 1794531206
+    },
+    {
+     "author": "fx_guest_043",
+     "text": "I like panel 63!",
+     "like_count": 1,
+     "timestamp": 1794526814
+    },
+    {
+     "author": "fx_guest_014",
+     "text": "I like panel 65!",
+     "like_count": 1,
+     "timestamp": 1794524358
+    }
+   ]
+  },
+  {
+   "id": "FX_Post_039"
+  },
+  {
+   "id": "FX_Post_040"
+  },
+  {
+   "id": "FX_Post_041"
+  },
+  {
+   "id": "FX_Post_042"
+  },
+  {
+   "id": "FX_Post_043"
+  },
+  {
+   "id": "FX_Post_044"
+  },
+  {
+   "id": "FX_Post_047"
+  },
+  {
+   "id": "FX_Post_045"
+  },
+  {
+   "id": "FX_Post_046"
+  },
+  {
+   "id": "FX_Post_048"
+  },
+  {
+   "id": "FX_Post_049"
+  },
+  {
+   "id": "FX_Post_050"
+  },
+  {
+   "id": "FX_Post_052"
+  },
+  {
+   "id": "FX_Post_051"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "image post, one image (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_020"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphImage",
+  "shortcode": "FX_Post_020",
+  "product_type": "feed",
+  "taken_at_timestamp": 1793530800,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "A paper owl by @fx_ink glides across a silver moon. 🌙"
+     }
+    }
+   ]
+  },
+  "comment_count": 817,
+  "like_count": 272623,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": null,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": null,
+  "coauthor_producers": [],
+  "sponsor_tags": null,
+  "is_paid_partnership": false,
+  "carousel_media_count": null,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_map",
+   "full_name": "Map Society",
+   "is_verified": true,
+   "id": "9000000000000157"
+  },
+  "clips_audio": {
+   "audio_type": null,
+   "music_info": null,
+   "original_audio_title": null,
+   "artist": null
+  },
+  "items": []
+ }
+}

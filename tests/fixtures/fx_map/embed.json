@@ -1,0 +1,555 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "public profile (fx_map)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/fx_map/embed/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/fx_map/embed/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "username": "fx_map",
+   "full_name": "Map Society",
+   "verified": true,
+   "is_verified": true,
+   "profile_pic_url": "https://media.invalid/removed",
+   "followers_count": 268149093,
+   "posts_count": 32163,
+   "has_public_story": true,
+   "pronouns": [],
+   "graphql_media": [
+    {
+     "shortcode_media": {
+      "__typename": "GraphSidecar",
+      "id": "9000000000000145",
+      "shortcode": "FX_Post_063",
+      "is_video": false,
+      "dimensions": {
+       "height": 1350,
+       "width": 1080
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "A harbor with @fx_clock. ⚓"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 16
+      },
+      "edge_liked_by": {
+       "count": 3937
+      },
+      "commenter_count": 16,
+      "taken_at_timestamp": 1794535201,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": false,
+      "is_affiliate": false,
+      "is_paid_partnership": false,
+      "coauthor_producers": [],
+      "media_preview": null,
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": []
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null,
+      "edge_sidecar_to_children": {
+       "edges": [
+        {
+         "node": {
+          "__typename": "GraphImage",
+          "id": "9000000000000144",
+          "shortcode": "FX_Post_062",
+          "is_video": false,
+          "commenter_count": 0,
+          "dimensions": {
+           "height": 1350,
+           "width": 1080
+          },
+          "display_url": "https://media.invalid/removed",
+          "sharing_friction_info": {
+           "should_have_sharing_friction": false,
+           "bloks_app_url": null
+          },
+          "media_overlay_info": null
+         }
+        },
+        {
+         "node": {
+          "__typename": "GraphImage",
+          "id": "9000000000000143",
+          "shortcode": "FX_Post_061",
+          "is_video": false,
+          "commenter_count": 0,
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "display_url": "https://media.invalid/removed",
+          "sharing_friction_info": {
+           "should_have_sharing_friction": false,
+           "bloks_app_url": null
+          },
+          "media_overlay_info": null
+         }
+        },
+        {
+         "node": {
+          "__typename": "GraphImage",
+          "id": "9000000000000140",
+          "shortcode": "FX_Post_058",
+          "is_video": false,
+          "commenter_count": 0,
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "display_url": "https://media.invalid/removed",
+          "sharing_friction_info": {
+           "should_have_sharing_friction": false,
+           "bloks_app_url": null
+          },
+          "media_overlay_info": null
+         }
+        },
+        {
+         "node": {
+          "__typename": "GraphImage",
+          "id": "9000000000000142",
+          "shortcode": "FX_Post_060",
+          "is_video": false,
+          "commenter_count": 0,
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "display_url": "https://media.invalid/removed",
+          "sharing_friction_info": {
+           "should_have_sharing_friction": false,
+           "bloks_app_url": null
+          },
+          "media_overlay_info": null
+         }
+        },
+        {
+         "node": {
+          "__typename": "GraphImage",
+          "id": "9000000000000141",
+          "shortcode": "FX_Post_059",
+          "is_video": false,
+          "commenter_count": 0,
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "display_url": "https://media.invalid/removed",
+          "sharing_friction_info": {
+           "should_have_sharing_friction": false,
+           "bloks_app_url": null
+          },
+          "media_overlay_info": null
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "shortcode_media": {
+      "__typename": "GraphVideo",
+      "id": "9000000000000139",
+      "shortcode": "FX_Post_057",
+      "is_video": true,
+      "dimensions": {
+       "height": 1920,
+       "width": 1080
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "Our new clock tower by @fx_clock. 🕰️"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 12
+      },
+      "edge_liked_by": {
+       "count": 4091
+      },
+      "commenter_count": 14,
+      "taken_at_timestamp": 1794521081,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": false,
+      "is_affiliate": false,
+      "is_paid_partnership": true,
+      "coauthor_producers": [],
+      "media_preview": "demo-preview",
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": [
+        {
+         "node": {
+          "id": "9000000000000018",
+          "username": "fx_clock",
+          "is_verified": true,
+          "profile_pic_url": "https://media.invalid/removed"
+         }
+        }
+       ]
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null
+     }
+    },
+    {
+     "shortcode_media": {
+      "__typename": "GraphVideo",
+      "id": "9000000000000138",
+      "shortcode": "FX_Post_037",
+      "is_video": true,
+      "dimensions": {
+       "height": 1920,
+       "width": 1080
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "A tiny train crosses a bridge. 🚂"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 116
+      },
+      "edge_liked_by": {
+       "count": 22820
+      },
+      "commenter_count": 113,
+      "taken_at_timestamp": 1794481608,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": false,
+      "is_affiliate": false,
+      "is_paid_partnership": false,
+      "coauthor_producers": [],
+      "media_preview": "demo-preview",
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": []
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null
+     }
+    },
+    {
+     "shortcode_media": {
+      "__typename": "GraphVideo",
+      "id": "9000000000000137",
+      "shortcode": "FX_Post_036",
+      "is_video": true,
+      "dimensions": {
+       "height": 1280,
+       "width": 720
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "A paper moon at dawn. 🌗"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 70
+      },
+      "edge_liked_by": {
+       "count": 0
+      },
+      "commenter_count": 61,
+      "taken_at_timestamp": 1794431352,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": true,
+      "is_affiliate": false,
+      "is_paid_partnership": false,
+      "coauthor_producers": [
+       {
+        "id": "9000000000000157",
+        "username": "fx_map",
+        "is_verified": true,
+        "profile_pic_url": "https://media.invalid/removed"
+       }
+      ],
+      "media_preview": "demo-preview",
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": []
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null
+     }
+    },
+    {
+     "shortcode_media": {
+      "__typename": "GraphVideo",
+      "id": "9000000000000135",
+      "shortcode": "FX_Post_024",
+      "is_video": true,
+      "dimensions": {
+       "height": 1920,
+       "width": 1080
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "Snow on a model hill. ❄️"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 118
+      },
+      "edge_liked_by": {
+       "count": 19279
+      },
+      "commenter_count": 117,
+      "taken_at_timestamp": 1794416403,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": false,
+      "is_affiliate": false,
+      "is_paid_partnership": false,
+      "coauthor_producers": [
+       {
+        "id": "9000000000000022",
+        "username": "fx_guest_085",
+        "is_verified": true,
+        "profile_pic_url": "https://media.invalid/removed"
+       },
+       {
+        "id": "9000000000000116",
+        "username": "fx_guest_036",
+        "is_verified": true,
+        "profile_pic_url": "https://media.invalid/removed"
+       }
+      ],
+      "media_preview": "demo-preview",
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": []
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null
+     }
+    },
+    {
+     "shortcode_media": {
+      "__typename": "GraphImage",
+      "id": "9000000000000136",
+      "shortcode": "FX_Post_025",
+      "is_video": false,
+      "dimensions": {
+       "height": 721,
+       "width": 1080
+      },
+      "display_url": "https://media.invalid/removed",
+      "edge_media_to_caption": {
+       "edges": [
+        {
+         "node": {
+          "text": "Five boats in a jar. ⛵"
+         }
+        }
+       ]
+      },
+      "edge_media_to_comment": {
+       "count": 91
+      },
+      "edge_liked_by": {
+       "count": 15795
+      },
+      "commenter_count": 84,
+      "taken_at_timestamp": 1794412699,
+      "owner": {
+       "id": "9000000000000157",
+       "profile_pic_url": "https://media.invalid/removed",
+       "username": "fx_map",
+       "has_public_story": true,
+       "is_private": false,
+       "is_unpublished": false,
+       "is_verified": true,
+       "edge_followed_by": {
+        "count": 268149093
+       },
+       "edge_owner_to_timeline_media": {
+        "count": 32163
+       },
+       "edge_owner_to_timeline_video_media": {
+        "count": 1901
+       }
+      },
+      "like_and_view_counts_disabled": false,
+      "is_affiliate": false,
+      "is_paid_partnership": true,
+      "coauthor_producers": [],
+      "media_preview": null,
+      "location": null,
+      "edge_media_to_sponsor_user": {
+       "edges": [
+        {
+         "node": {
+          "id": "9000000000000115",
+          "username": "fx_port",
+          "is_verified": true,
+          "profile_pic_url": "https://media.invalid/removed"
+         }
+        }
+       ]
+      },
+      "sharing_friction_info": {
+       "should_have_sharing_friction": false,
+       "bloks_app_url": null
+      },
+      "pinned_for_users": [],
+      "media_overlay_info": null
+     }
+    }
+   ],
+   "owner_id": 9000000000000157,
+   "profile_link": "https://www.instagram.com/fx_map/?utm_source=ig_embed&ig_rid=sample",
+   "profile_link_ios": "user?username=fx_map&utm_source=ig_embed&ig_rid=sample",
+   "type": "Profile"
+  }
+ },
+ "visible": {
+  "username": null,
+  "verified_badge": false,
+  "social_proof": null,
+  "caption": null,
+  "comments_link": null
+ }
+}

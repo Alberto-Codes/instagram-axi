@@ -1,0 +1,129 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel with 2 tagged users (fx_track)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_022"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphVideo",
+  "shortcode": "FX_Post_022",
+  "product_type": "clips",
+  "taken_at_timestamp": 1793651178,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "A drum solo by @fx_beat 🎵\n\n#DemoMusic"
+     }
+    }
+   ]
+  },
+  "comment_count": 283,
+  "like_count": 44941,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": true,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": {
+   "in": [
+    {
+     "position": [
+      0.0653594807,
+      0.0163398702
+     ],
+     "user": {
+      "aigm_account_label_info": null,
+      "full_name": "Demo Band",
+      "id": "9000000000000020",
+      "is_verified": true,
+      "pk": "9000000000000020",
+      "profile_pic_url": "https://media.invalid/removed",
+      "username": "fx_beat"
+     }
+    },
+    {
+     "position": [
+      0,
+      0
+     ],
+     "user": {
+      "aigm_account_label_info": null,
+      "full_name": "Dune Fair™",
+      "id": "9000000000000156",
+      "is_verified": true,
+      "pk": "9000000000000156",
+      "profile_pic_url": "https://media.invalid/removed",
+      "username": "fx_guest_064"
+     }
+    }
+   ]
+  },
+  "coauthor_producers": [
+   {
+    "__typename": "XDTUserDict",
+    "aigm_account_label_info": null,
+    "friendship_status": null,
+    "full_name": "Dune Fair™",
+    "id": "9000000000000156",
+    "is_unpublished": false,
+    "is_verified": true,
+    "pk": "9000000000000156",
+    "profile_pic_url": "https://media.invalid/removed",
+    "supervision_info": null,
+    "username": "fx_guest_064"
+   },
+   {
+    "__typename": "XDTUserDict",
+    "aigm_account_label_info": null,
+    "friendship_status": null,
+    "full_name": "Demo Band",
+    "id": "9000000000000020",
+    "is_unpublished": false,
+    "is_verified": true,
+    "pk": "9000000000000020",
+    "profile_pic_url": "https://media.invalid/removed",
+    "supervision_info": null,
+    "username": "fx_beat"
+   }
+  ],
+  "sponsor_tags": null,
+  "is_paid_partnership": false,
+  "carousel_media_count": null,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_track",
+   "full_name": "Track Meet™",
+   "is_verified": true,
+   "id": "9000000000000021"
+  },
+  "clips_audio": {
+   "audio_type": "original_sounds",
+   "music_info": null,
+   "original_audio_title": "Original audio",
+   "artist": "fx_track"
+  },
+  "items": []
+ }
+}

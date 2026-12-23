@@ -1,0 +1,24 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "public profile (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--flat-playlist",
+  "--playlist-items",
+  "1:6",
+  "--",
+  "https://www.instagram.com/fx_map/"
+ ],
+ "exit_code": 1,
+ "stderr": "WARNING: The program functionality for this site has been marked as broken, and will probably not work.\nERROR: [instagram:user] fx_map: Unable to extract data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+ "data": null
+}

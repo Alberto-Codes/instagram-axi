@@ -1,0 +1,43 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 7 items: 4 images and 3 videos (fx_craft)",
+  "cookies": false
+ },
+ "graph_v23_no_token": {
+  "endpoint": "https://graph.facebook.com/v23.0/instagram_oembed",
+  "status": 200,
+  "response": {
+   "version": "1.0",
+   "provider_name": "Instagram",
+   "provider_url": "https://www.instagram.com/",
+   "type": "rich",
+   "width": 658,
+   "html": "<6435 characters of blockquote HTML>"
+  }
+ },
+ "www_api_v1": {
+  "endpoint": "https://www.instagram.com/api/v1/oembed/",
+  "status": 200,
+  "response": {
+   "version": "1.0",
+   "title": "Build a paper carousel with seven panels. Cut the base and the roof from blue card. Paint the roof before you fold the tabs. Leave the windows open. Add a stripe along the rim. 🎠\n\nSlide a wooden pin through both circles. A small bead will keep each part in place. Use a ruler to mark seven equal spaces for your paper birds. Make each bird a different color.\n\nFold two wings for each bird and attach a loop of cotton thread. Tie each loop to a hole in your roof. Turn your model slowly and adjust each string until all seven birds hang at different heights.\n\nNow shine a small lamp through each window. Watch seven shadows turn around your room. Try a warm bulb for sunset or a blue bulb for moonlight. Share a photo of your finished model with a friend. Build again. Enjoy folding!",
+   "author_name": "fx_craft",
+   "author_url": "https://www.instagram.com/fx_craft",
+   "author_id": 9000000000000158,
+   "media_id": "9000000000000132_9000000000000158",
+   "provider_name": "Instagram",
+   "provider_url": "https://www.instagram.com",
+   "type": "rich",
+   "width": 658,
+   "height": null,
+   "html": "<6965 characters of blockquote HTML>",
+   "thumbnail_url": "https://media.invalid/removed",
+   "thumbnail_width": 640,
+   "thumbnail_height": 800
+  }
+ }
+}

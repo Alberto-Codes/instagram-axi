@@ -1,0 +1,192 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 7 items: 4 images and 3 videos (fx_craft)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/p/FX_Post_017/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/p/FX_Post_017/embed/captioned/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "type": "GraphSidecar",
+   "shortcode": "FX_Post_017",
+   "copyright_blocked": false
+  },
+  "gql_data": {
+   "shortcode_media": {
+    "__typename": "GraphSidecar",
+    "id": "9000000000000132",
+    "shortcode": "FX_Post_017",
+    "is_video": false,
+    "display_url": "https://media.invalid/removed",
+    "dimensions": {
+     "height": 1800,
+     "width": 1440
+    },
+    "accessibility_caption": null,
+    "edge_media_to_caption": {
+     "edges": [
+      {
+       "node": {
+        "text": "Build a paper carousel with seven panels. Cut the base and the roof from blue card. Paint the roof before you fold the tabs. Leave the windows open. Add a stripe along the rim. 🎠\n\nSlide a wooden pin through both circles. A small bead will keep each part in place. Use a ruler to mark seven equal spaces for your paper birds. Make each bird a different color.\n\nFold two wings for each bird and attach a loop of cotton thread. Tie each loop to a hole in your roof. Turn your model slowly and adjust each string until all seven birds hang at different heights.\n\nNow shine a small lamp through each window. Watch seven shadows turn around your room. Try a warm bulb for sunset or a blue bulb for moonlight. Share a photo of your finished model with a friend. Build again. Enjoy folding!"
+       }
+      }
+     ]
+    },
+    "edge_media_to_comment": {
+     "count": 1285
+    },
+    "edge_liked_by": {
+     "count": 29156
+    },
+    "owner": {
+     "id": "9000000000000158",
+     "username": "fx_craft",
+     "is_verified": true,
+     "profile_pic_url": "https://media.invalid/removed",
+     "edge_followed_by": {
+      "count": 23581591
+     }
+    },
+    "edge_sidecar_to_children": {
+     "edges": [
+      {
+       "node": {
+        "id": "9000000000000125",
+        "shortcode": "FX_Post_010",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1800,
+         "width": 1440
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000126",
+        "shortcode": "FX_Post_011",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1463,
+         "width": 1170
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000130",
+        "shortcode": "FX_Post_015",
+        "is_video": true,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1080,
+         "width": 864
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        },
+        "video_url": "https://media.invalid/removed"
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000129",
+        "shortcode": "FX_Post_014",
+        "is_video": true,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1080,
+         "width": 864
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        },
+        "video_url": "https://media.invalid/removed"
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000127",
+        "shortcode": "FX_Post_012",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1463,
+         "width": 1170
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000131",
+        "shortcode": "FX_Post_016",
+        "is_video": true,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1080,
+         "width": 864
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        },
+        "video_url": "https://media.invalid/removed"
+       }
+      },
+      {
+       "node": {
+        "id": "9000000000000128",
+        "shortcode": "FX_Post_013",
+        "is_video": false,
+        "display_url": "https://media.invalid/removed",
+        "dimensions": {
+         "height": 1463,
+         "width": 1170
+        },
+        "accessibility_caption": null,
+        "owner": {
+         "id": "9000000000000158",
+         "username": "fx_craft"
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "visible": {
+  "username": "fx_craft",
+  "verified_badge": true,
+  "social_proof": "29,156 likes",
+  "caption": "fx_craft",
+  "comments_link": "View all 1,285 comments"
+ }
+}

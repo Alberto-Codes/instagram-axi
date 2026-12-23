@@ -1,0 +1,30 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel with 2 tagged users (fx_track)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "gallery-dl==1.32.19",
+  "--config-ignore",
+  "-j",
+  "--range",
+  "1-3",
+  "https://www.instagram.com/reel/FX_Post_022/"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": [
+  [
+   -1,
+   {
+    "error": "AbortExtraction",
+    "message": "HTTP redirect to login page (https://www.instagram.com/accounts/login/)"
+   }
+  ]
+ ]
+}

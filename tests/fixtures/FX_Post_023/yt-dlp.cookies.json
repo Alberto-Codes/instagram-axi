@@ -1,0 +1,178 @@
+{
+ "_fixture": {
+  "role": "a Reel with a limited audience, read with the cookies of a logged-in browser",
+  "recorded": "constructed",
+  "note": "Constructed example with duration and no comments key.",
+  "cookies": true
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--cookies-from-browser",
+  "firefox:<profile path>",
+  "--",
+  "https://www.instagram.com/p/FX_Post_023/"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "id": "FX_Post_023",
+  "title": "Video by fx_pool",
+  "description": "A blue kite takes flight 🪁",
+  "channel": "fx_pool",
+  "uploader_id": "9000000000000112",
+  "uploader": "Pool Sample",
+  "timestamp": 1704067200,
+  "like_count": 248,
+  "comment_count": 37,
+  "duration": 14.25,
+  "webpage_url": "https://www.instagram.com/p/FX_Post_023/",
+  "original_url": "https://www.instagram.com/p/FX_Post_023/",
+  "webpage_url_basename": "FX_Post_023",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "playlist": null,
+  "playlist_index": null,
+  "thumbnail": "https://media.invalid/removed",
+  "display_id": "FX_Post_023",
+  "fulltitle": "Video by fx_pool",
+  "duration_string": "14",
+  "upload_date": "20240101",
+  "release_year": null,
+  "_has_drm": null,
+  "format": "dash-9000000000000017v - 1440x2560 (DASH video)+dash-9000000000000007a - audio only (DASH audio)",
+  "format_id": "dash-9000000000000017v+dash-9000000000000007a",
+  "ext": "mp4",
+  "protocol": "https+https",
+  "language": null,
+  "format_note": "DASH video+DASH audio",
+  "filesize_approx": 10006937,
+  "tbr": 7002.143,
+  "width": 1440,
+  "height": 2560,
+  "resolution": "1440x2560",
+  "fps": null,
+  "dynamic_range": "SDR",
+  "vcodec": "vp09.00.50.08.00.01.01.01.00",
+  "vbr": 6942.216,
+  "stretched_ratio": null,
+  "aspect_ratio": 0.56,
+  "acodec": "mp4a.40.5",
+  "abr": 59.927,
+  "asr": 44100,
+  "audio_channels": null,
+  "_type": "video",
+  "formats": [
+   {
+    "format_id": "dash-9000000000000007a",
+    "ext": "m4a",
+    "vcodec": "none",
+    "acodec": "mp4a.40.5",
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "9000000000000008v-0",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "9000000000000008v-1",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "9000000000000008v-2",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000011v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000009v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000010v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000012v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000014v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000015v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000013v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.40.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 1080,
+    "height": 1920
+   },
+   {
+    "format_id": "dash-9000000000000016v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.50.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 1440,
+    "height": 2560
+   },
+   {
+    "format_id": "dash-9000000000000017v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.50.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 1440,
+    "height": 2560
+   }
+  ],
+  "thumbnail_count": 2
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, original audio (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_001"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphVideo",
+  "shortcode": "FX_Post_001",
+  "product_type": "clips",
+  "taken_at_timestamp": 1781366525,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "Along a quiet bend in our model river, we found a new species of lantern with a silver frame and two glass wings as two lanterns float past a painted bridge at dusk. One lamp casts a golden trail over deep water. 🏮\n\n#RiverLantern is on @fx_reef and @fx_bay."
+     }
+    }
+   ]
+  },
+  "comment_count": 641,
+  "like_count": 228090,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": true,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": null,
+  "coauthor_producers": [],
+  "sponsor_tags": null,
+  "is_paid_partnership": false,
+  "carousel_media_count": null,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_map",
+   "full_name": "Map Society",
+   "is_verified": true,
+   "id": "9000000000000157"
+  },
+  "clips_audio": {
+   "audio_type": "original_sounds",
+   "music_info": null,
+   "original_audio_title": "Original audio",
+   "artist": "fx_map"
+  },
+  "items": []
+ }
+}

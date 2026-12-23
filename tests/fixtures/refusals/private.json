@@ -1,0 +1,10 @@
+{
+ "_fixture": {
+  "role": "a post of a private account (a shortcode with 28 extra characters)",
+  "built_from": "yt-dlp 2026.10.26: yt_dlp/extractor/instagram.py (InstagramIE._real_extract) and the login hint of yt_dlp/extractor/common.py",
+  "note": "Not a recorded run. No probe of docs/explanation/access-path.md saw this refusal. The text is the message that the downloader source gives for this case.",
+  "cookies": false
+ },
+ "exit_code": 1,
+ "stderr": "ERROR: [Instagram] FX_Post_020AAAAAAAAAAAAAAAAAAAAAAAAAAAA: This content is only available for registered users who follow this account. Use --cookies, --cookies-from-browser, --username and --password, --netrc-cmd, or --netrc (instagram) to provide account credentials. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies"
+}

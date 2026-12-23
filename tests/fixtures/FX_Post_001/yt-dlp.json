@@ -1,0 +1,254 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, original audio (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--",
+  "https://www.instagram.com/reel/FX_Post_001/"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "id": "FX_Post_001",
+  "title": "Video by fx_map",
+  "description": "Along a quiet bend in our model river, we found a new species of lantern with a silver frame and two glass wings as two lanterns float past a painted bridge at dusk. One lamp casts a golden trail over deep water. 🏮\n\n#RiverLantern is on @fx_reef and @fx_bay.",
+  "channel": "fx_map",
+  "uploader_id": "9000000000000157",
+  "uploader": "Map Society",
+  "timestamp": 1781366525,
+  "like_count": 228090,
+  "comment_count": 641,
+  "comments": [
+   {
+    "author": "fx_guest_092",
+    "id": "9000000000000082",
+    "text": "🪁🌵",
+    "timestamp": 1786299487,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_116",
+    "id": "9000000000000061",
+    "text": "Brilliant!",
+    "timestamp": 1785452272,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_038",
+    "id": "9000000000000045",
+    "text": "彩り 82 🎨",
+    "timestamp": 1784979073,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_009",
+    "id": "9000000000000070",
+    "text": "I like panel 52!",
+    "timestamp": 1784819262,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_021",
+    "id": "9000000000000026",
+    "text": "Brilliant! 彩り 33 🎨",
+    "timestamp": 1784783114,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_066",
+    "id": "9000000000000051",
+    "text": "彩り 109 🎨",
+    "timestamp": 1784764593,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_111",
+    "id": "9000000000000068",
+    "text": "彩り 85 🎨",
+    "timestamp": 1784692445,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_073",
+    "id": "9000000000000081",
+    "text": "彩り 45 🎨",
+    "timestamp": 1784680269,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_117",
+    "id": "9000000000000058",
+    "text": "I like panel 67!",
+    "timestamp": 1784505362,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_013",
+    "id": "9000000000000075",
+    "text": "Brilliant! 彩り 100 🎨",
+    "timestamp": 1784378702,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_121",
+    "id": "9000000000000078",
+    "text": "🪁🌲",
+    "timestamp": 1784163043,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_019",
+    "id": "9000000000000029",
+    "text": "彩り 77 🎨",
+    "timestamp": 1784101583,
+    "like_count": 0
+   }
+  ],
+  "webpage_url": "https://www.instagram.com/reel/FX_Post_001/",
+  "original_url": "https://www.instagram.com/reel/FX_Post_001/",
+  "webpage_url_basename": "FX_Post_001",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "playlist": null,
+  "playlist_index": null,
+  "thumbnail": "https://media.invalid/removed",
+  "display_id": "FX_Post_001",
+  "fulltitle": "Video by fx_map",
+  "upload_date": "20260613",
+  "release_year": null,
+  "_has_drm": null,
+  "format": "dash-9000000000000023v - 1080x1920 (DASH video)+dash-9000000000000019a - audio only (DASH audio)",
+  "format_id": "dash-9000000000000023v+dash-9000000000000019a",
+  "ext": "mp4",
+  "protocol": "https+https",
+  "language": null,
+  "format_note": "DASH video+DASH audio",
+  "filesize_approx": null,
+  "tbr": 2543.774,
+  "width": 1080,
+  "height": 1920,
+  "resolution": "1080x1920",
+  "fps": null,
+  "dynamic_range": "SDR",
+  "vcodec": "vp09.00.40.08.00.01.01.01.00",
+  "vbr": 2470.377,
+  "stretched_ratio": null,
+  "aspect_ratio": 0.56,
+  "acodec": "mp4a.40.5",
+  "abr": 73.397,
+  "asr": 48000,
+  "audio_channels": null,
+  "_type": "video",
+  "formats": [
+   {
+    "format_id": "dash-9000000000000019a",
+    "ext": "m4a",
+    "vcodec": "none",
+    "acodec": "mp4a.40.5",
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "1",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "2",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "3",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "dash-9000000000000000v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000114v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000001v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000113v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000024v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000043v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000025v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000023v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.40.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 1080,
+    "height": 1920
+   }
+  ],
+  "thumbnail_count": 13
+ }
+}

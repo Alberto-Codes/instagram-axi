@@ -1,0 +1,77 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel with 2 tagged users (fx_track)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/reel/FX_Post_022/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/reel/FX_Post_022/embed/captioned/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "type": "GraphVideo",
+   "shortcode": "FX_Post_022",
+   "copyright_blocked": false
+  },
+  "gql_data": {
+   "shortcode_media": {
+    "__typename": "GraphVideo",
+    "id": "9000000000000134",
+    "shortcode": "FX_Post_022",
+    "is_video": true,
+    "display_url": "https://media.invalid/removed",
+    "thumbnail_src": "https://media.invalid/removed",
+    "dimensions": {
+     "height": 1080,
+     "width": 608
+    },
+    "video_duration": 21.098,
+    "video_view_count": 264701,
+    "accessibility_caption": null,
+    "edge_media_to_caption": {
+     "edges": [
+      {
+       "node": {
+        "text": "A drum solo by @fx_beat 🎵\n\n#DemoMusic"
+       }
+      }
+     ]
+    },
+    "edge_media_to_comment": {
+     "count": 283
+    },
+    "edge_liked_by": {
+     "count": 44941
+    },
+    "product_type": "clips",
+    "clips_music_attribution_info": {
+     "artist_name": "fx_track",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "should_mute_audio": false
+    },
+    "owner": {
+     "id": "9000000000000021",
+     "username": "fx_track",
+     "is_verified": true,
+     "profile_pic_url": "https://media.invalid/removed",
+     "edge_followed_by": {
+      "count": 16174338
+     }
+    },
+    "video_url": "https://media.invalid/removed"
+   }
+  }
+ },
+ "visible": {
+  "username": "fx_track",
+  "verified_badge": true,
+  "social_proof": "44,941 likes",
+  "caption": "fx_track",
+  "comments_link": "View all 283 comments"
+ }
+}

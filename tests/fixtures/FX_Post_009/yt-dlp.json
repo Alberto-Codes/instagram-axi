@@ -1,0 +1,559 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 5 images only (fx_sky)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--",
+  "https://www.instagram.com/p/FX_Post_009/"
+ ],
+ "exit_code": 0,
+ "stderr": "WARNING: No video formats found!\nWARNING: Requested format is not available\nWARNING: No video formats found!\nWARNING: Requested format is not available\nWARNING: No video formats found!\nWARNING: Requested format is not available\nWARNING: No video formats found!\nWARNING: Requested format is not available\nWARNING: No video formats found!\nWARNING: Requested format is not available",
+ "data": {
+  "_type": "playlist",
+  "id": "FX_Post_009",
+  "title": "Post by fx_sky",
+  "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+  "channel": "fx_sky",
+  "uploader_id": "9000000000000155",
+  "uploader": "Sky Lab",
+  "timestamp": 1791492977,
+  "like_count": 623556,
+  "comment_count": 2245,
+  "entries": [
+   {
+    "id": "FX_Post_007",
+    "title": "Video by fx_sky",
+    "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+    "channel": "fx_sky",
+    "uploader_id": "9000000000000155",
+    "uploader": "Sky Lab",
+    "timestamp": 1791492977,
+    "like_count": 623556,
+    "comment_count": 2245,
+    "comments": [
+     {
+      "author": "fx_guest_001",
+      "id": "9000000000000027",
+      "text": "彩り 69 🎨",
+      "timestamp": 1794258346,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_046",
+      "id": "9000000000000074",
+      "text": "I like panel 37!",
+      "timestamp": 1794057676,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_040",
+      "id": "9000000000000034",
+      "text": "彩り 104 🎨",
+      "timestamp": 1794047740,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_090",
+      "id": "9000000000000031",
+      "text": "彩り 50 🎨",
+      "timestamp": 1793970743,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000030",
+      "text": "چه رنگ زیبایی 🌈 97",
+      "timestamp": 1793887482,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000046",
+      "text": "چه رنگ زیبایی 🌈 98",
+      "timestamp": 1793887372,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_024",
+      "id": "9000000000000039",
+      "text": "彩り 47 🎨",
+      "timestamp": 1793876913,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_039",
+      "id": "9000000000000065",
+      "text": "#démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #fin",
+      "timestamp": 1793869556,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_074",
+      "id": "9000000000000060",
+      "text": "🪁🌴",
+      "timestamp": 1793795039,
+      "like_count": 0
+     }
+    ],
+    "playlist_count": 5,
+    "playlist": "Post by fx_sky",
+    "playlist_id": "FX_Post_009",
+    "playlist_title": "Post by fx_sky",
+    "playlist_uploader": "Sky Lab",
+    "playlist_uploader_id": "9000000000000155",
+    "playlist_channel": "fx_sky",
+    "playlist_channel_id": null,
+    "playlist_webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "n_entries": 5,
+    "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "webpage_url_basename": "FX_Post_009",
+    "webpage_url_domain": "instagram.com",
+    "playlist_index": 1,
+    "__last_playlist_index": 5,
+    "extractor": "Instagram",
+    "extractor_key": "Instagram",
+    "playlist_autonumber": 1,
+    "thumbnail": "https://media.invalid/removed",
+    "display_id": "FX_Post_007",
+    "fulltitle": "Video by fx_sky",
+    "upload_date": "20261008",
+    "release_year": null,
+    "_has_drm": null,
+    "formats": [],
+    "thumbnail_count": 14
+   },
+   {
+    "id": "FX_Post_004",
+    "title": "Video by fx_sky",
+    "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+    "channel": "fx_sky",
+    "uploader_id": "9000000000000155",
+    "uploader": "Sky Lab",
+    "timestamp": 1791492977,
+    "like_count": 623556,
+    "comment_count": 2245,
+    "comments": [
+     {
+      "author": "fx_guest_001",
+      "id": "9000000000000027",
+      "text": "彩り 69 🎨",
+      "timestamp": 1794258346,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_046",
+      "id": "9000000000000074",
+      "text": "I like panel 37!",
+      "timestamp": 1794057676,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_040",
+      "id": "9000000000000034",
+      "text": "彩り 104 🎨",
+      "timestamp": 1794047740,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_090",
+      "id": "9000000000000031",
+      "text": "彩り 50 🎨",
+      "timestamp": 1793970743,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000030",
+      "text": "چه رنگ زیبایی 🌈 97",
+      "timestamp": 1793887482,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000046",
+      "text": "چه رنگ زیبایی 🌈 98",
+      "timestamp": 1793887372,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_024",
+      "id": "9000000000000039",
+      "text": "彩り 47 🎨",
+      "timestamp": 1793876913,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_039",
+      "id": "9000000000000065",
+      "text": "#démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #fin",
+      "timestamp": 1793869556,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_074",
+      "id": "9000000000000060",
+      "text": "🪁🌴",
+      "timestamp": 1793795039,
+      "like_count": 0
+     }
+    ],
+    "playlist_count": 5,
+    "playlist": "Post by fx_sky",
+    "playlist_id": "FX_Post_009",
+    "playlist_title": "Post by fx_sky",
+    "playlist_uploader": "Sky Lab",
+    "playlist_uploader_id": "9000000000000155",
+    "playlist_channel": "fx_sky",
+    "playlist_channel_id": null,
+    "playlist_webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "n_entries": 5,
+    "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "webpage_url_basename": "FX_Post_009",
+    "webpage_url_domain": "instagram.com",
+    "playlist_index": 2,
+    "__last_playlist_index": 5,
+    "extractor": "Instagram",
+    "extractor_key": "Instagram",
+    "playlist_autonumber": 2,
+    "thumbnail": "https://media.invalid/removed",
+    "display_id": "FX_Post_004",
+    "fulltitle": "Video by fx_sky",
+    "upload_date": "20261008",
+    "release_year": null,
+    "_has_drm": null,
+    "formats": [],
+    "thumbnail_count": 14
+   },
+   {
+    "id": "FX_Post_008",
+    "title": "Video by fx_sky",
+    "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+    "channel": "fx_sky",
+    "uploader_id": "9000000000000155",
+    "uploader": "Sky Lab",
+    "timestamp": 1791492977,
+    "like_count": 623556,
+    "comment_count": 2245,
+    "comments": [
+     {
+      "author": "fx_guest_001",
+      "id": "9000000000000027",
+      "text": "彩り 69 🎨",
+      "timestamp": 1794258346,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_046",
+      "id": "9000000000000074",
+      "text": "I like panel 37!",
+      "timestamp": 1794057676,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_040",
+      "id": "9000000000000034",
+      "text": "彩り 104 🎨",
+      "timestamp": 1794047740,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_090",
+      "id": "9000000000000031",
+      "text": "彩り 50 🎨",
+      "timestamp": 1793970743,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000030",
+      "text": "چه رنگ زیبایی 🌈 97",
+      "timestamp": 1793887482,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000046",
+      "text": "چه رنگ زیبایی 🌈 98",
+      "timestamp": 1793887372,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_024",
+      "id": "9000000000000039",
+      "text": "彩り 47 🎨",
+      "timestamp": 1793876913,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_039",
+      "id": "9000000000000065",
+      "text": "#démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #fin",
+      "timestamp": 1793869556,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_074",
+      "id": "9000000000000060",
+      "text": "🪁🌴",
+      "timestamp": 1793795039,
+      "like_count": 0
+     }
+    ],
+    "playlist_count": 5,
+    "playlist": "Post by fx_sky",
+    "playlist_id": "FX_Post_009",
+    "playlist_title": "Post by fx_sky",
+    "playlist_uploader": "Sky Lab",
+    "playlist_uploader_id": "9000000000000155",
+    "playlist_channel": "fx_sky",
+    "playlist_channel_id": null,
+    "playlist_webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "n_entries": 5,
+    "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "webpage_url_basename": "FX_Post_009",
+    "webpage_url_domain": "instagram.com",
+    "playlist_index": 3,
+    "__last_playlist_index": 5,
+    "extractor": "Instagram",
+    "extractor_key": "Instagram",
+    "playlist_autonumber": 3,
+    "thumbnail": "https://media.invalid/removed",
+    "display_id": "FX_Post_008",
+    "fulltitle": "Video by fx_sky",
+    "upload_date": "20261008",
+    "release_year": null,
+    "_has_drm": null,
+    "formats": [],
+    "thumbnail_count": 14
+   },
+   {
+    "id": "FX_Post_005",
+    "title": "Video by fx_sky",
+    "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+    "channel": "fx_sky",
+    "uploader_id": "9000000000000155",
+    "uploader": "Sky Lab",
+    "timestamp": 1791492977,
+    "like_count": 623556,
+    "comment_count": 2245,
+    "comments": [
+     {
+      "author": "fx_guest_001",
+      "id": "9000000000000027",
+      "text": "彩り 69 🎨",
+      "timestamp": 1794258346,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_046",
+      "id": "9000000000000074",
+      "text": "I like panel 37!",
+      "timestamp": 1794057676,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_040",
+      "id": "9000000000000034",
+      "text": "彩り 104 🎨",
+      "timestamp": 1794047740,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_090",
+      "id": "9000000000000031",
+      "text": "彩り 50 🎨",
+      "timestamp": 1793970743,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000030",
+      "text": "چه رنگ زیبایی 🌈 97",
+      "timestamp": 1793887482,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000046",
+      "text": "چه رنگ زیبایی 🌈 98",
+      "timestamp": 1793887372,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_024",
+      "id": "9000000000000039",
+      "text": "彩り 47 🎨",
+      "timestamp": 1793876913,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_039",
+      "id": "9000000000000065",
+      "text": "#démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #fin",
+      "timestamp": 1793869556,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_074",
+      "id": "9000000000000060",
+      "text": "🪁🌴",
+      "timestamp": 1793795039,
+      "like_count": 0
+     }
+    ],
+    "playlist_count": 5,
+    "playlist": "Post by fx_sky",
+    "playlist_id": "FX_Post_009",
+    "playlist_title": "Post by fx_sky",
+    "playlist_uploader": "Sky Lab",
+    "playlist_uploader_id": "9000000000000155",
+    "playlist_channel": "fx_sky",
+    "playlist_channel_id": null,
+    "playlist_webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "n_entries": 5,
+    "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "webpage_url_basename": "FX_Post_009",
+    "webpage_url_domain": "instagram.com",
+    "playlist_index": 4,
+    "__last_playlist_index": 5,
+    "extractor": "Instagram",
+    "extractor_key": "Instagram",
+    "playlist_autonumber": 4,
+    "thumbnail": "https://media.invalid/removed",
+    "display_id": "FX_Post_005",
+    "fulltitle": "Video by fx_sky",
+    "upload_date": "20261008",
+    "release_year": null,
+    "_has_drm": null,
+    "formats": [],
+    "thumbnail_count": 14
+   },
+   {
+    "id": "FX_Post_006",
+    "title": "Video by fx_sky",
+    "description": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight",
+    "channel": "fx_sky",
+    "uploader_id": "9000000000000155",
+    "uploader": "Sky Lab",
+    "timestamp": 1791492977,
+    "like_count": 623556,
+    "comment_count": 2245,
+    "comments": [
+     {
+      "author": "fx_guest_001",
+      "id": "9000000000000027",
+      "text": "彩り 69 🎨",
+      "timestamp": 1794258346,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_046",
+      "id": "9000000000000074",
+      "text": "I like panel 37!",
+      "timestamp": 1794057676,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_040",
+      "id": "9000000000000034",
+      "text": "彩り 104 🎨",
+      "timestamp": 1794047740,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_090",
+      "id": "9000000000000031",
+      "text": "彩り 50 🎨",
+      "timestamp": 1793970743,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000030",
+      "text": "چه رنگ زیبایی 🌈 97",
+      "timestamp": 1793887482,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_078",
+      "id": "9000000000000046",
+      "text": "چه رنگ زیبایی 🌈 98",
+      "timestamp": 1793887372,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_024",
+      "id": "9000000000000039",
+      "text": "彩り 47 🎨",
+      "timestamp": 1793876913,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_039",
+      "id": "9000000000000065",
+      "text": "#démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #démo 🌟 #fin",
+      "timestamp": 1793869556,
+      "like_count": 0
+     },
+     {
+      "author": "fx_guest_074",
+      "id": "9000000000000060",
+      "text": "🪁🌴",
+      "timestamp": 1793795039,
+      "like_count": 0
+     }
+    ],
+    "playlist_count": 5,
+    "playlist": "Post by fx_sky",
+    "playlist_id": "FX_Post_009",
+    "playlist_title": "Post by fx_sky",
+    "playlist_uploader": "Sky Lab",
+    "playlist_uploader_id": "9000000000000155",
+    "playlist_channel": "fx_sky",
+    "playlist_channel_id": null,
+    "playlist_webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "n_entries": 5,
+    "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+    "webpage_url_basename": "FX_Post_009",
+    "webpage_url_domain": "instagram.com",
+    "playlist_index": 5,
+    "__last_playlist_index": 5,
+    "extractor": "Instagram",
+    "extractor_key": "Instagram",
+    "playlist_autonumber": 5,
+    "thumbnail": "https://media.invalid/removed",
+    "display_id": "FX_Post_006",
+    "fulltitle": "Video by fx_sky",
+    "upload_date": "20261008",
+    "release_year": null,
+    "_has_drm": null,
+    "formats": [],
+    "thumbnail_count": 14
+   }
+  ],
+  "webpage_url": "https://www.instagram.com/p/FX_Post_009/",
+  "original_url": "https://www.instagram.com/p/FX_Post_009/",
+  "webpage_url_basename": "FX_Post_009",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "upload_date": "20261008",
+  "release_year": null,
+  "playlist_count": 5,
+  "__files_to_move": {},
+  "formats": [],
+  "thumbnail_count": 0,
+  "comments": []
+ }
+}

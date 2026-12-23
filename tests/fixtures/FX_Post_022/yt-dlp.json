@@ -1,0 +1,247 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel with 2 tagged users (fx_track)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--",
+  "https://www.instagram.com/reel/FX_Post_022/"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "id": "FX_Post_022",
+  "title": "Video by fx_track",
+  "description": "A drum solo by @fx_beat 🎵\n\n#DemoMusic",
+  "channel": "fx_track",
+  "uploader_id": "9000000000000021",
+  "uploader": "Track Meet™",
+  "timestamp": 1793651178,
+  "like_count": 44941,
+  "comment_count": 283,
+  "comments": [
+   {
+    "author": "fx_guest_034",
+    "id": "9000000000000083",
+    "text": "彩り 55 🎨",
+    "timestamp": 1794540713,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_041",
+    "id": "9000000000000059",
+    "text": "🪁🌱",
+    "timestamp": 1794438898,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_070",
+    "id": "9000000000000044",
+    "text": "彩り 71 🎨",
+    "timestamp": 1794404405,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_025",
+    "id": "9000000000000035",
+    "text": "I like panel 83!",
+    "timestamp": 1794298358,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_022",
+    "id": "9000000000000077",
+    "text": "🪁🌳",
+    "timestamp": 1794245566,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_099",
+    "id": "9000000000000050",
+    "text": "彩り 43 🎨",
+    "timestamp": 1794181535,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_050",
+    "id": "9000000000000085",
+    "text": "🪁🌹",
+    "timestamp": 1794109776,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_017",
+    "id": "9000000000000062",
+    "text": "🪁🌽",
+    "timestamp": 1794082167,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_095",
+    "id": "9000000000000064",
+    "text": "彩り 62 🎨",
+    "timestamp": 1794060354,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_081",
+    "id": "9000000000000088",
+    "text": "彩り 56 🎨",
+    "timestamp": 1794019350,
+    "like_count": 1
+   },
+   {
+    "author": "fx_guest_048",
+    "id": "9000000000000080",
+    "text": "🪁🌼",
+    "timestamp": 1794005656,
+    "like_count": 0
+   }
+  ],
+  "webpage_url": "https://www.instagram.com/reel/FX_Post_022/",
+  "original_url": "https://www.instagram.com/reel/FX_Post_022/",
+  "webpage_url_basename": "FX_Post_022",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "playlist": null,
+  "playlist_index": null,
+  "thumbnail": "https://media.invalid/removed",
+  "display_id": "FX_Post_022",
+  "fulltitle": "Video by fx_track",
+  "upload_date": "20261102",
+  "release_year": null,
+  "_has_drm": null,
+  "format": "dash-9000000000000104v - 608x1080 (DASH video)+dash-9000000000000103a - audio only (DASH audio)",
+  "format_id": "dash-9000000000000104v+dash-9000000000000103a",
+  "ext": "mp4",
+  "protocol": "https+https",
+  "language": null,
+  "format_note": "DASH video+DASH audio",
+  "filesize_approx": null,
+  "tbr": 2156.634,
+  "width": 608,
+  "height": 1080,
+  "resolution": "608x1080",
+  "fps": null,
+  "dynamic_range": "SDR",
+  "vcodec": "vp09.00.31.08.00.01.01.01.00",
+  "vbr": 2086.088,
+  "stretched_ratio": null,
+  "aspect_ratio": 0.56,
+  "acodec": "mp4a.40.5",
+  "abr": 70.546,
+  "asr": 48000,
+  "audio_channels": null,
+  "_type": "video",
+  "formats": [
+   {
+    "format_id": "dash-9000000000000103a",
+    "ext": "m4a",
+    "vcodec": "none",
+    "acodec": "mp4a.40.5",
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "1",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "2",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "3",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "dash-9000000000000106v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000107v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000105v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000108v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000109v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000111v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000110v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   },
+   {
+    "format_id": "dash-9000000000000104v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 608,
+    "height": 1080
+   }
+  ],
+  "thumbnail_count": 11
+ }
+}

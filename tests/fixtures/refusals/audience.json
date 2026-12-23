@@ -1,0 +1,11 @@
+{
+ "_fixture": {
+  "role": "a Reel with a limited audience: Instagram limits who can see it, and a browser asks for a login",
+  "recorded": "constructed",
+  "note": "Constructed example. The downloader wrote 'null' to stdout; 'data' is that value.",
+  "cookies": false
+ },
+ "exit_code": 1,
+ "data": null,
+ "stderr": "ERROR: [Instagram] FX_Post_023: This content isn't available to everyone: It can't be seen by certain audiences."
+}

@@ -1,0 +1,105 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 5 images only (fx_sky)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_009"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphSidecar",
+  "shortcode": "FX_Post_009",
+  "product_type": "carousel_container",
+  "taken_at_timestamp": 1791492977,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "Back from orbit! 🚀\n\nOur crew drew a new map with @fx_station and @fx_orbit. #Sky #Map #Flight"
+     }
+    }
+   ]
+  },
+  "comment_count": 2245,
+  "like_count": 623556,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": null,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": null,
+  "coauthor_producers": [],
+  "sponsor_tags": null,
+  "is_paid_partnership": false,
+  "carousel_media_count": 5,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_sky",
+   "full_name": "Sky Lab",
+   "is_verified": true,
+   "id": "9000000000000155"
+  },
+  "clips_audio": {
+   "audio_type": null,
+   "music_info": null,
+   "original_audio_title": null,
+   "artist": null
+  },
+  "items": [
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_007",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_004",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_008",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_005",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_006",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   }
+  ]
+ }
+}

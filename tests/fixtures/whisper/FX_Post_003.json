@@ -1,0 +1,110 @@
+{
+ "text": " Our harbor wakes up. A bell starts to ring. Small boats move past a row of blue houses and under a wooden bridge, each with a little flag and a lamp to guide it back to port. Our teams are rowing as one.",
+ "segments": [
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 1.42,
+   "end": 4.02,
+   "text": " Our harbor wakes up. A bell starts to ring.",
+   "tokens": [
+    50365,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    50465
+   ],
+   "avg_logprob": -0.234,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 1.08e-10,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 4.26,
+   "end": 9.02,
+   "text": " Small boats move past a row of blue houses and under a wooden bridge,",
+   "tokens": [
+    50365,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    50465
+   ],
+   "avg_logprob": -0.234,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 1.08e-10,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.6,
+   "end": 12.98,
+   "text": " each with a little flag and a lamp to guide it back to port.",
+   "tokens": [
+    50365,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    50465
+   ],
+   "avg_logprob": -0.234,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 1.08e-10,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 14.42,
+   "end": 16.1,
+   "text": " Our teams are rowing as one.",
+   "tokens": [
+    50365,
+    100,
+    101,
+    102,
+    103,
+    104,
+    50465
+   ],
+   "avg_logprob": -0.234,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 1.08e-10,
+   "words": null,
+   "temperature": 0.0
+  }
+ ],
+ "language": "en"
+}

@@ -1,0 +1,136 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "image post, one image (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--",
+  "https://www.instagram.com/p/FX_Post_020/"
+ ],
+ "exit_code": 0,
+ "stderr": "WARNING: [Instagram] There is no video in this post\nWARNING: No video formats found!\nWARNING: Requested format is not available",
+ "data": {
+  "id": "FX_Post_020",
+  "title": "Video by fx_map",
+  "description": "A paper owl by @fx_ink glides across a silver moon. 🌙",
+  "channel": "fx_map",
+  "uploader_id": "9000000000000157",
+  "uploader": "Map Society",
+  "timestamp": 1793530800,
+  "like_count": 272623,
+  "comment_count": 817,
+  "comments": [
+   {
+    "author": "fx_guest_020",
+    "id": "9000000000000066",
+    "text": "彩り 78 🎨",
+    "timestamp": 1794546244,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_112",
+    "id": "9000000000000086",
+    "text": "I like panel 36!",
+    "timestamp": 1794543468,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_065",
+    "id": "9000000000000038",
+    "text": "🪁🌿",
+    "timestamp": 1794540842,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_118",
+    "id": "9000000000000032",
+    "text": "Brilliant! 彩り 35 🎨",
+    "timestamp": 1794539942,
+    "like_count": 1
+   },
+   {
+    "author": "fx_guest_075",
+    "id": "9000000000000099",
+    "text": "彩り 86 🎨",
+    "timestamp": 1794534456,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_076",
+    "id": "9000000000000054",
+    "text": "🪁🌶",
+    "timestamp": 1794525651,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_047",
+    "id": "9000000000000069",
+    "text": "🪁🍂",
+    "timestamp": 1794517334,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_110",
+    "id": "9000000000000071",
+    "text": "🪁🍀",
+    "timestamp": 1794515139,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_059",
+    "id": "9000000000000100",
+    "text": "🪁🌷",
+    "timestamp": 1794506996,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_018",
+    "id": "9000000000000049",
+    "text": "🪁🌱",
+    "timestamp": 1794496865,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_052",
+    "id": "9000000000000037",
+    "text": "すてきな色！🌈",
+    "timestamp": 1794478269,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_088",
+    "id": "9000000000000057",
+    "text": "🪁🌾",
+    "timestamp": 1794460557,
+    "like_count": 0
+   }
+  ],
+  "webpage_url": "https://www.instagram.com/p/FX_Post_020/",
+  "original_url": "https://www.instagram.com/p/FX_Post_020/",
+  "webpage_url_basename": "FX_Post_020",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "playlist": null,
+  "playlist_index": null,
+  "thumbnail": "https://media.invalid/removed",
+  "display_id": "FX_Post_020",
+  "fulltitle": "Video by fx_map",
+  "upload_date": "20261101",
+  "release_year": null,
+  "_has_drm": null,
+  "_type": "video",
+  "formats": [],
+  "thumbnail_count": 14
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "_fixture": {
+  "constructed": "2026-11-12",
+  "role": "unknown handle",
+  "source": "Constructed, not a recorded run. No probe recorded an unknown handle. The body has the error page marker that the post embed adapter detects; Instagram can also give HTTP 404."
+ },
+ "url": "https://www.instagram.com/fx_map_not_real/embed/",
+ "status": 200,
+ "context": null,
+ "body": "<html><script>{\"pageID\":\"httpErrorPage\"}</script></html>"
+}

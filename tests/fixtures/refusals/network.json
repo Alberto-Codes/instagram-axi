@@ -1,0 +1,10 @@
+{
+ "_fixture": {
+  "role": "no network: the host name does not resolve",
+  "built_from": "yt-dlp 2026.10.26: yt_dlp/extractor/instagram.py (InstagramIE._real_extract) and the login hint of yt_dlp/extractor/common.py",
+  "note": "Not a recorded run. No probe of docs/explanation/access-path.md saw this refusal. The text is the message that the downloader source gives for this case.",
+  "cookies": false
+ },
+ "exit_code": 1,
+ "stderr": "WARNING: [Instagram] FX_Post_020: Unable to download JSON metadata: [Errno 6] Could not resolve host: www.instagram.com\nERROR: [Instagram] FX_Post_020: Unable to download webpage: [Errno 6] Could not resolve host: www.instagram.com (caused by TransportError('[Errno 6] Could not resolve host: www.instagram.com'))"
+}

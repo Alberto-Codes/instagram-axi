@@ -1,0 +1,254 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, paid partnership with a sponsor tag (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--ignore-no-formats-error",
+  "--",
+  "https://www.instagram.com/reel/FX_Post_003/"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "id": "FX_Post_003",
+  "title": "Video by fx_map",
+  "description": "Made with @fx_clock. A small crew takes a paper boat across a model lake. Every wave starts with a single turn of a wheel. ⛵\n\nFor #PaperHarbor we built a town of tiny shops and trees. At dawn we light each window by hand. Our boats carry folded letters from one end of town to the other.\n\nWatch a sailor guide a boat under a low bridge. Look for a red flag at the top of each tower. A bell rings when the boat comes home. We used a second camera to show how a paddle moves under water.\n\nSee #TinyFleet and #ModelLake with @fx_reef, @fx_bay and @fx_map.",
+  "channel": "fx_map",
+  "uploader_id": "9000000000000157",
+  "uploader": "Map Society",
+  "timestamp": 1790860795,
+  "like_count": 38673,
+  "comment_count": 216,
+  "comments": [
+   {
+    "author": "fx_guest_089",
+    "id": "9000000000000063",
+    "text": "彩り 34 🎨",
+    "timestamp": 1793279976,
+    "like_count": 1
+   },
+   {
+    "author": "fx_guest_029",
+    "id": "9000000000000067",
+    "text": "彩り 88 🎨",
+    "timestamp": 1793255212,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_029",
+    "id": "9000000000000036",
+    "text": "Can you fold a sail?",
+    "timestamp": 1793255167,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_029",
+    "id": "9000000000000056",
+    "text": "🪁🍁",
+    "timestamp": 1793255144,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_079",
+    "id": "9000000000000089",
+    "text": "彩り 42 🎨",
+    "timestamp": 1791749055,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_106",
+    "id": "9000000000000042",
+    "text": "🪁🍀",
+    "timestamp": 1791722653,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_120",
+    "id": "9000000000000090",
+    "text": "I like panel 44!",
+    "timestamp": 1791706550,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_104",
+    "id": "9000000000000101",
+    "text": "🪁🌸",
+    "timestamp": 1791641863,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_023",
+    "id": "9000000000000040",
+    "text": "I like panel 70!",
+    "timestamp": 1791633093,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_051",
+    "id": "9000000000000102",
+    "text": "🪁🌰",
+    "timestamp": 1791612023,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_027",
+    "id": "9000000000000076",
+    "text": "彩り 41 🎨",
+    "timestamp": 1791551576,
+    "like_count": 0
+   },
+   {
+    "author": "fx_guest_087",
+    "id": "9000000000000097",
+    "text": "彩り 51 🎨",
+    "timestamp": 1791436544,
+    "like_count": 0
+   }
+  ],
+  "webpage_url": "https://www.instagram.com/reel/FX_Post_003/",
+  "original_url": "https://www.instagram.com/reel/FX_Post_003/",
+  "webpage_url_basename": "FX_Post_003",
+  "webpage_url_domain": "instagram.com",
+  "extractor": "Instagram",
+  "extractor_key": "Instagram",
+  "playlist": null,
+  "playlist_index": null,
+  "thumbnail": "https://media.invalid/removed",
+  "display_id": "FX_Post_003",
+  "fulltitle": "Video by fx_map",
+  "upload_date": "20261001",
+  "release_year": null,
+  "_has_drm": null,
+  "format": "dash-9000000000000152v - 1080x1920 (DASH video)+dash-9000000000000146a - audio only (DASH audio)",
+  "format_id": "dash-9000000000000152v+dash-9000000000000146a",
+  "ext": "mp4",
+  "protocol": "https+https",
+  "language": null,
+  "format_note": "DASH video+DASH audio",
+  "filesize_approx": null,
+  "tbr": 1695.4779999999998,
+  "width": 1080,
+  "height": 1920,
+  "resolution": "1080x1920",
+  "fps": null,
+  "dynamic_range": "SDR",
+  "vcodec": "vp09.00.40.08.00.01.01.01.00",
+  "vbr": 1629.186,
+  "stretched_ratio": null,
+  "aspect_ratio": 0.56,
+  "acodec": "mp4a.40.5",
+  "abr": 66.292,
+  "asr": 44100,
+  "audio_channels": null,
+  "_type": "video",
+  "formats": [
+   {
+    "format_id": "dash-9000000000000146a",
+    "ext": "m4a",
+    "vcodec": "none",
+    "acodec": "mp4a.40.5",
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "1",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "2",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "3",
+    "ext": "mp4",
+    "vcodec": null,
+    "acodec": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "format_id": "dash-9000000000000150v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.30.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 540,
+    "height": 960
+   },
+   {
+    "format_id": "dash-9000000000000153v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000154v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000148v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000151v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000147v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000149v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.31.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 720,
+    "height": 1280
+   },
+   {
+    "format_id": "dash-9000000000000152v",
+    "ext": "mp4",
+    "vcodec": "vp09.00.40.08.00.01.01.01.00",
+    "acodec": "none",
+    "width": 1080,
+    "height": 1920
+   }
+  ],
+  "thumbnail_count": 13
+ }
+}

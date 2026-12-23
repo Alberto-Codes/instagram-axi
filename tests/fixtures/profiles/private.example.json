@@ -1,0 +1,24 @@
+{
+ "_fixture": {
+  "constructed": "2026-11-12",
+  "role": "private profile",
+  "source": "Constructed, not a recorded run. No probe recorded a private profile. The shape is the recorded fx_map/embed.json with the counts and no recent posts. The handle is not a real account."
+ },
+ "url": "https://www.instagram.com/private.example/embed/",
+ "status": 200,
+ "context": {
+  "context": {
+   "username": "private.example",
+   "full_name": "Private Example",
+   "verified": false,
+   "is_verified": false,
+   "profile_pic_url": "https://media.invalid/removed",
+   "followers_count": 412,
+   "posts_count": 57,
+   "has_public_story": false,
+   "pronouns": [],
+   "graphql_media": [],
+   "type": "Profile"
+  }
+ }
+}

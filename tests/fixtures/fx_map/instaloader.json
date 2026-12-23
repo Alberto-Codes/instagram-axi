@@ -1,0 +1,69 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "public profile (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--no-posts",
+  "--no-profile-pic",
+  "--",
+  "fx_map"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "username": "fx_map",
+  "full_name": "Map Society",
+  "is_verified": true,
+  "is_private": false,
+  "biography": "A miniature world in paper. 🌍",
+  "bio_links": [
+   {
+    "creation_source": "NONE",
+    "image_url": "",
+    "is_pinned": false,
+    "link_id": "9000000000000041",
+    "link_type": "external",
+    "media_accent_color_hex": "",
+    "media_type": "none",
+    "title": "",
+    "url": "http://example.invalid/demo"
+   },
+   {
+    "creation_source": "NONE",
+    "image_url": "",
+    "is_pinned": false,
+    "link_id": "9000000000000028",
+    "link_type": "external",
+    "media_accent_color_hex": "",
+    "media_type": "none",
+    "title": "Model plans",
+    "url": "https://example.invalid/demo"
+   }
+  ],
+  "external_url": null,
+  "category_name": null,
+  "edge_followed_by": {
+   "count": 268143241
+  },
+  "edge_follow": {
+   "count": 195
+  },
+  "all_media_count": null,
+  "has_any_clips": true,
+  "pronouns": []
+ }
+}

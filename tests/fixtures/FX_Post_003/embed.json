@@ -1,0 +1,77 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, paid partnership with a sponsor tag (fx_map)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/reel/FX_Post_003/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/reel/FX_Post_003/embed/captioned/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "type": "GraphVideo",
+   "shortcode": "FX_Post_003",
+   "copyright_blocked": false
+  },
+  "gql_data": {
+   "shortcode_media": {
+    "__typename": "GraphVideo",
+    "id": "9000000000000118",
+    "shortcode": "FX_Post_003",
+    "is_video": true,
+    "display_url": "https://media.invalid/removed",
+    "thumbnail_src": "https://media.invalid/removed",
+    "dimensions": {
+     "height": 1920,
+     "width": 1080
+    },
+    "video_duration": 90.09,
+    "video_view_count": 348824,
+    "accessibility_caption": null,
+    "edge_media_to_caption": {
+     "edges": [
+      {
+       "node": {
+        "text": "Made with @fx_clock. A small crew takes a paper boat across a model lake. Every wave starts with a single turn of a wheel. ⛵\n\nFor #PaperHarbor we built a town of tiny shops and trees. At dawn we light each window by hand. Our boats carry folded letters from one end of town to the other.\n\nWatch a sailor guide a boat under a low bridge. Look for a red flag at the top of each tower. A bell rings when the boat comes home. We used a second camera to show how a paddle moves under water.\n\nSee #TinyFleet and #ModelLake with @fx_reef, @fx_bay and @fx_map."
+       }
+      }
+     ]
+    },
+    "edge_media_to_comment": {
+     "count": 216
+    },
+    "edge_liked_by": {
+     "count": 38673
+    },
+    "product_type": "clips",
+    "clips_music_attribution_info": {
+     "artist_name": "fx_map",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "should_mute_audio": false
+    },
+    "owner": {
+     "id": "9000000000000157",
+     "username": "fx_map",
+     "is_verified": true,
+     "profile_pic_url": "https://media.invalid/removed",
+     "edge_followed_by": {
+      "count": 268149093
+     }
+    },
+    "video_url": "https://media.invalid/removed"
+   }
+  }
+ },
+ "visible": {
+  "username": "fx_map",
+  "verified_badge": true,
+  "social_proof": "38,673 likes",
+  "caption": "fx_map",
+  "comments_link": "View all 216 comments"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": " You.",
+ "segments": [
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.0,
+   "text": " You.",
+   "tokens": [
+    50365,
+    100,
+    50465
+   ],
+   "avg_logprob": -0.867,
+   "compression_ratio": 0.273,
+   "no_speech_prob": 1.03e-10,
+   "words": null,
+   "temperature": 0.0
+  }
+ ],
+ "language": "en"
+}

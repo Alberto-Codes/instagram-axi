@@ -1,0 +1,23 @@
+{
+ "text": " I.",
+ "segments": [
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.0,
+   "text": " I.",
+   "tokens": [
+    50365,
+    100,
+    50465
+   ],
+   "avg_logprob": -1.05,
+   "compression_ratio": 0.111,
+   "no_speech_prob": 1.36e-10,
+   "words": null,
+   "temperature": 1.0
+  }
+ ],
+ "language": "en"
+}

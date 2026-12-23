@@ -1,0 +1,77 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, original audio (fx_map)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/reel/FX_Post_001/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/reel/FX_Post_001/embed/captioned/",
+ "page_id": null,
+ "context": {
+  "context": {
+   "type": "GraphVideo",
+   "shortcode": "FX_Post_001",
+   "copyright_blocked": false
+  },
+  "gql_data": {
+   "shortcode_media": {
+    "__typename": "GraphVideo",
+    "id": "9000000000000117",
+    "shortcode": "FX_Post_001",
+    "is_video": true,
+    "display_url": "https://media.invalid/removed",
+    "thumbnail_src": "https://media.invalid/removed",
+    "dimensions": {
+     "height": 1920,
+     "width": 1080
+    },
+    "video_duration": 34.794,
+    "video_view_count": 2136457,
+    "accessibility_caption": null,
+    "edge_media_to_caption": {
+     "edges": [
+      {
+       "node": {
+        "text": "Along a quiet bend in our model river, we found a new species of lantern with a silver frame and two glass wings as two lanterns float past a painted bridge at dusk. One lamp casts a golden trail over deep water. 🏮\n\n#RiverLantern is on @fx_reef and @fx_bay."
+       }
+      }
+     ]
+    },
+    "edge_media_to_comment": {
+     "count": 641
+    },
+    "edge_liked_by": {
+     "count": 228090
+    },
+    "product_type": "clips",
+    "clips_music_attribution_info": {
+     "artist_name": "fx_map",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "should_mute_audio": false
+    },
+    "owner": {
+     "id": "9000000000000157",
+     "username": "fx_map",
+     "is_verified": true,
+     "profile_pic_url": "https://media.invalid/removed",
+     "edge_followed_by": {
+      "count": 268149093
+     }
+    },
+    "video_url": "https://media.invalid/removed"
+   }
+  }
+ },
+ "visible": {
+  "username": "fx_map",
+  "verified_badge": true,
+  "social_proof": "228,090 likes",
+  "caption": "fx_map",
+  "comments_link": "View all 641 comments"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "carousel, 7 items: 4 images and 3 videos (fx_craft)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_017"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphSidecar",
+  "shortcode": "FX_Post_017",
+  "product_type": "carousel_container",
+  "taken_at_timestamp": 1791557911,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "Build a paper carousel with seven panels. Cut the base and the roof from blue card. Paint the roof before you fold the tabs. Leave the windows open. Add a stripe along the rim. 🎠\n\nSlide a wooden pin through both circles. A small bead will keep each part in place. Use a ruler to mark seven equal spaces for your paper birds. Make each bird a different color.\n\nFold two wings for each bird and attach a loop of cotton thread. Tie each loop to a hole in your roof. Turn your model slowly and adjust each string until all seven birds hang at different heights.\n\nNow shine a small lamp through each window. Watch seven shadows turn around your room. Try a warm bulb for sunset or a blue bulb for moonlight. Share a photo of your finished model with a friend. Build again. Enjoy folding!"
+     }
+    }
+   ]
+  },
+  "comment_count": 1285,
+  "like_count": 29156,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": null,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": null,
+  "coauthor_producers": [],
+  "sponsor_tags": null,
+  "is_paid_partnership": false,
+  "carousel_media_count": 7,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_craft",
+   "full_name": "Craft Lab’s Team",
+   "is_verified": true,
+   "id": "9000000000000158"
+  },
+  "clips_audio": {
+   "audio_type": null,
+   "music_info": null,
+   "original_audio_title": null,
+   "artist": null
+  },
+  "items": [
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_010",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_011",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphVideo",
+    "shortcode": "FX_Post_015",
+    "is_video": true,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphVideo",
+    "shortcode": "FX_Post_014",
+    "is_video": true,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_012",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphVideo",
+    "shortcode": "FX_Post_016",
+    "is_video": true,
+    "accessibility_caption": null,
+    "dimensions": null
+   },
+   {
+    "__typename": "GraphImage",
+    "shortcode": "FX_Post_013",
+    "is_video": false,
+    "accessibility_caption": null,
+    "dimensions": null
+   }
+  ]
+ }
+}

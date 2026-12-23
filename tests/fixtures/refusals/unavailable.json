@@ -1,0 +1,10 @@
+{
+ "_fixture": {
+  "role": "a removed post without cookies: the ruling request of Instagram gives a reason with 'not available'",
+  "built_from": "yt-dlp 2026.10.26: yt_dlp/extractor/instagram.py (InstagramIE._real_extract: the title and the description of get_ruling_for_content, raised as ExtractorError(error, expected=True), without the login hint)",
+  "note": "Not a recorded run. The downloader source does not contain the words 'not available': they are the text of Instagram in the ruling answer. The title and the description here are an assumed example of such a text.",
+  "cookies": false
+ },
+ "exit_code": 1,
+ "stderr": "ERROR: [Instagram] FX_Post_064: Post not available: This post is not available."
+}

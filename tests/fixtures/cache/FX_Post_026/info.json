@@ -1,0 +1,102 @@
+{
+ "_fixture": "a constructed info.json of a Reel of 53 seconds, without media URLs",
+ "id": "FX_Post_026",
+ "_type": "video",
+ "title": "Video by fx_guest_077",
+ "description": "Amber Studio has a pattern for beginners.\n\nReady? Send “WEAVE” for a skill card. #weaver #loom",
+ "uploader": "Luma Example",
+ "channel": "fx_guest_077",
+ "timestamp": 1794448830,
+ "upload_date": "20261112",
+ "like_count": 2560,
+ "comment_count": 1742,
+ "width": 1080,
+ "height": 1920,
+ "webpage_url": "https://www.instagram.com/reel/FX_Post_026/",
+ "formats": [
+  {
+   "format_id": "dash-9000000000000002a",
+   "vcodec": "none",
+   "acodec": "mp4a.40.5"
+  },
+  {
+   "format_id": "1",
+   "vcodec": null,
+   "acodec": null
+  },
+  {
+   "format_id": "2",
+   "vcodec": null,
+   "acodec": null
+  },
+  {
+   "format_id": "3",
+   "vcodec": null,
+   "acodec": null
+  },
+  {
+   "format_id": "dash-9000000000000006v",
+   "vcodec": "vp09.00.21.08.00.01.01.01.00",
+   "acodec": "none"
+  },
+  {
+   "format_id": "dash-9000000000000004v",
+   "vcodec": "vp09.00.30.08.00.01.01.01.00",
+   "acodec": "none"
+  },
+  {
+   "format_id": "dash-9000000000000003v",
+   "vcodec": "vp09.00.31.08.00.01.01.01.00",
+   "acodec": "none"
+  },
+  {
+   "format_id": "dash-9000000000000005v",
+   "vcodec": "vp09.00.40.08.00.01.01.01.00",
+   "acodec": "none"
+  }
+ ],
+ "comments": [
+  {
+   "author": "fx_guest_045",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794578353
+  },
+  {
+   "author": "fx_guest_035",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794577210
+  },
+  {
+   "author": "fx_guest_115",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794577085
+  },
+  {
+   "author": "fx_guest_069",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794577059
+  },
+  {
+   "author": "fx_guest_015",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794576956
+  },
+  {
+   "author": "fx_guest_012",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794576870
+  },
+  {
+   "author": "fx_guest_060",
+   "text": "WEAVE",
+   "like_count": 0,
+   "timestamp": 1794576848
+  }
+ ]
+}

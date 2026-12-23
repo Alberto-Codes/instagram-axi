@@ -1,0 +1,22 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "image post, one image (fx_map)",
+  "cookies": false
+ },
+ "url": "https://www.instagram.com/p/FX_Post_020/embed/captioned/",
+ "status": 200,
+ "final_url": "https://www.instagram.com/p/FX_Post_020/embed/captioned/",
+ "page_id": null,
+ "context": null,
+ "visible": {
+  "username": "fx_map",
+  "verified_badge": true,
+  "social_proof": "272,639 likes",
+  "caption": "fx_map A paper owl by @fx_ink glides across a silver moon. 🌙",
+  "comments_link": "View all 817 comments"
+ }
+}

@@ -1,0 +1,4 @@
+{"constructed": "Not from a live run. The values are plausible for one clear word: avg_logprob is near the speech runs of transcription.md, no_speech_prob is low.",
+ "text": " Yes.",
+ "segments": [{"id": 1, "seek": 0, "start": 0.52, "end": 1.1, "text": " Yes.", "tokens": [50365, 1079, 13, 50395], "avg_logprob": -0.31, "compression_ratio": 0.38, "no_speech_prob": 0.02, "words": null, "temperature": 0.0}],
+ "language": "en"}

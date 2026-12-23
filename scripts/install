@@ -1,0 +1,264 @@
+#!/usr/bin/env python3
+"""Install a copied wheel in a dedicated uv tool environment, and link the skill.
+
+The tool goes to its own uv tool directory, with a launcher in ``~/.local/bin``
+or ``<prefix>/bin``. The skill directory of this checkout is linked into the
+skills directory of each harness in use: ``~/.claude/skills`` when ``~/.claude``
+exists, and ``~/.agents/skills`` when ``~/.agents`` exists. The script changes
+no harness settings; only ``instagram-axi setup hooks`` installs a hook.
+"""
+
+import hashlib
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+from instagram_axi.adapters.toon import field, table
+
+NAME = "instagram-axi"
+SKILL = ROOT / "skills" / NAME
+# The configuration directory of each harness, and its skills directory.
+HARNESS_SKILLS = {".claude": ".claude/skills", ".agents": ".agents/skills"}
+
+
+def invoke(argv: list[str], env: dict[str, str] | None = None) -> str:
+    """Capture tool noise and bound execution; the boundary reports failures."""
+    result = subprocess.run(
+        argv,
+        cwd=ROOT,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=180,
+        check=True,
+    )
+    return result.stdout.strip()
+
+
+def parse(args: list[str]) -> tuple[Path | None, bool, bool] | int:
+    """Validate the options before any change; give an exit code on an error."""
+    prefix = None
+    uninstall = False
+    help_requested = False
+    while args:
+        item = args.pop(0)
+        if (
+            item == "--prefix"
+            and args
+            and not args[0].startswith("-")
+            and prefix is None
+        ):
+            prefix = Path(args.pop(0)).expanduser()
+            if not prefix.is_absolute():
+                field("error", "--prefix must be an absolute path")
+                return 2
+        elif item == "--uninstall" and not uninstall:
+            uninstall = True
+        elif item in {"--help", "-h"}:
+            help_requested = True
+        else:
+            field("error", "unknown argument or missing value")
+            field("help", "valid flags: --prefix <absolute-path>, --uninstall, --help")
+            return 2
+    return prefix, uninstall, help_requested
+
+
+def skill_links() -> list[tuple[Path, str]]:
+    """Give the skill link of each harness in use, and its present state."""
+    home = Path.home()
+    links = []
+    for config, skills in HARNESS_SKILLS.items():
+        if not (home / config).is_dir():
+            continue
+        link = home / skills / NAME
+        if link.is_symlink():
+            state = "unchanged" if link.resolve() == SKILL.resolve() else "repaired"
+        elif link.exists():
+            state = "kept, not a link"
+        else:
+            state = "linked"
+        links.append((link, state))
+    return links
+
+
+def link_skill() -> list[tuple[Path, str]]:
+    """Link the skill for each harness in use; replace only a symbolic link."""
+    links = skill_links()
+    for link, state in links:
+        if state in {"linked", "repaired"}:
+            link.parent.mkdir(parents=True, exist_ok=True)
+            link.unlink(missing_ok=True)
+            link.symlink_to(SKILL, target_is_directory=True)
+    table("skills", ("path", "status"), [(str(p), s) for p, s in links])
+    return links
+
+
+def unlink_skill() -> None:
+    """Remove each skill link that points to this checkout."""
+    removed = []
+    for link, state in skill_links():
+        if state == "unchanged":
+            link.unlink()
+            removed.append((str(link), "removed"))
+    table("skills", ("path", "status"), removed)
+
+
+def build_and_install(uv: str, env: dict[str, str], stamp: str, sources) -> None:
+    """Build a wheel from a copy of the sources and install it as a uv tool."""
+    with tempfile.TemporaryDirectory(prefix=f"{NAME}-build-") as temporary:
+        source = Path(temporary) / "source"
+        for path in sources:
+            target = source / path.relative_to(ROOT)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, target)
+        (source / "src/instagram_axi/revision.txt").write_text(stamp + "\n")
+        output = Path(temporary) / "dist"
+        invoke(
+            [
+                uv,
+                "build",
+                str(source),
+                "--wheel",
+                "--no-sources",
+                "--out-dir",
+                str(output),
+            ]
+        )
+        (wheel,) = output.glob("*.whl")
+        invoke(
+            [
+                uv,
+                "tool",
+                "install",
+                "--python",
+                "3.14",
+                "--force",
+                "--no-index",
+                str(wheel),
+            ],
+            env,
+        )
+
+
+def revision(sources: list[Path]) -> str:
+    """Give the git revision and a digest of the sources that the wheel holds."""
+    digest = hashlib.sha256()
+    for path in sources:
+        digest.update(str(path.relative_to(ROOT)).encode() + b"\0" + path.read_bytes())
+    git = shutil.which("git")
+    commit = "source-archive"
+    if git and (ROOT / ".git").exists():
+        commit = invoke([git, "rev-parse", "HEAD"])
+        if invoke([git, "status", "--porcelain", "--untracked-files=normal"]):
+            commit += "-dirty"
+    return f"{commit} sha256:{digest.hexdigest()}"
+
+
+def main() -> int:
+    """Validate options before building or changing an installation."""
+    parsed = parse(sys.argv[1:])
+    if isinstance(parsed, int):
+        return parsed
+    prefix, uninstall, help_requested = parsed
+    if help_requested:
+        field("usage", "scripts/install [--prefix <absolute-path>] [--uninstall]")
+        field(
+            "defaults",
+            "launcher=~/.local/bin; data=$XDG_DATA_HOME/instagram-axi/tools; "
+            "skill=~/.claude/skills and ~/.agents/skills when the harness exists",
+        )
+        field(
+            "examples",
+            "scripts/install; scripts/install --prefix /path/to/prefix; "
+            "scripts/install --uninstall",
+        )
+        return 0
+    uv = shutil.which("uv")
+    if not uv:
+        field("error", "installer prerequisite uv is missing")
+        field("help", "Install uv using your machine setup, then retry scripts/install")
+        return 1
+    data = os.environ.get("XDG_DATA_HOME", "")
+    data_home = Path(data) if data.startswith("/") else Path.home() / ".local/share"
+    tool_dir = ((prefix / "share") if prefix else data_home) / f"{NAME}/tools"
+    bin_dir = (prefix if prefix else Path.home() / ".local") / "bin"
+    tool_dir, bin_dir = tool_dir.resolve(), bin_dir.resolve()
+    launcher = bin_dir / NAME
+    if (launcher.exists() or launcher.is_symlink()) and (
+        not launcher.is_symlink()
+        or not launcher.resolve().is_relative_to(tool_dir / NAME)
+    ):
+        field(
+            "error", "instagram-axi launcher exists and is not owned by this installer"
+        )
+        field(
+            "help",
+            "Choose a separate user prefix with "
+            "scripts/install --prefix '<absolute-path>'",
+        )
+        return 1
+    env = dict(
+        os.environ,
+        UV_TOOL_DIR=str(tool_dir),
+        UV_TOOL_BIN_DIR=str(bin_dir),
+        UV_NO_PROGRESS="1",
+    )
+    try:
+        if uninstall:
+            if (tool_dir / NAME).exists():
+                invoke([uv, "tool", "uninstall", NAME], env)
+            field("status", "uninstalled; configuration and state preserved")
+            unlink_skill()
+            return 0
+        sources = [
+            ROOT / "pyproject.toml",
+            ROOT / "README.md",
+            ROOT / "LICENSE",
+            *sorted(
+                p
+                for p in (ROOT / "src").rglob("*")
+                if p.is_file() and "__pycache__" not in p.parts
+            ),
+        ]
+        stamp = revision(sources)
+        receipts = list(
+            (tool_dir / f"{NAME}/lib").glob(
+                "python*/site-packages/instagram_axi/revision.txt"
+            )
+        )
+        current = launcher.exists() and any(
+            p.read_text().strip() == stamp for p in receipts
+        )
+        links_current = all(
+            s in {"unchanged", "kept, not a link"} for _, s in skill_links()
+        )
+        if current and links_current:
+            field("status", "already installed (no-op)")
+            field("bin", str(launcher))
+            link_skill()
+            return 0
+        if not current:
+            build_and_install(uv, env, stamp, sources)
+        field("status", "installed" if not current else "skill linked")
+        field("bin", str(launcher))
+        field("revision", stamp)
+        link_skill()
+        field("help", "Put the launcher directory on PATH; run instagram-axi doctor")
+        return 0
+    except (OSError, ValueError, subprocess.SubprocessError):
+        field("error", "installation operation failed; no harness settings were changed")
+        field(
+            "help",
+            "Check prefix permissions, uv/Python availability and build connectivity; "
+            "retry scripts/install with the same options",
+        )
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

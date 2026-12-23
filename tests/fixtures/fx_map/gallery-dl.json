@@ -1,0 +1,28 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "public profile (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "gallery-dl==1.32.19",
+  "--config-ignore",
+  "-j",
+  "https://www.instagram.com/fx_map/info"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": [
+  [
+   -1,
+   {
+    "error": "NotFoundError",
+    "message": "Requested user could not be found"
+   }
+  ]
+ ]
+}

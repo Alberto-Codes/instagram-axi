@@ -1,0 +1,81 @@
+{
+ "_fixture": {
+  "recorded": "constructed",
+  "yt_dlp": "2026.10.26",
+  "gallery_dl": "1.32.19",
+  "instaloader": "4.16",
+  "role": "Reel, paid partnership with a sponsor tag (fx_map)",
+  "cookies": false
+ },
+ "command": [
+  "uvx",
+  "instaloader==4.16",
+  "--no-pictures",
+  "--no-videos",
+  "--no-video-thumbnails",
+  "--no-compress-json",
+  "--quiet",
+  "--dirname-pattern",
+  "<tmp>/{target}",
+  "--",
+  "-FX_Post_003"
+ ],
+ "exit_code": 0,
+ "stderr": "",
+ "data": {
+  "__typename": "GraphVideo",
+  "shortcode": "FX_Post_003",
+  "product_type": "clips",
+  "taken_at_timestamp": 1790860795,
+  "edge_media_to_caption": {
+   "edges": [
+    {
+     "node": {
+      "text": "Made with @fx_clock. A small crew takes a paper boat across a model lake. Every wave starts with a single turn of a wheel. ⛵\n\nFor #PaperHarbor we built a town of tiny shops and trees. At dawn we light each window by hand. Our boats carry folded letters from one end of town to the other.\n\nWatch a sailor guide a boat under a low bridge. Look for a red flag at the top of each tower. A bell rings when the boat comes home. We used a second camera to show how a paddle moves under water.\n\nSee #TinyFleet and #ModelLake with @fx_reef, @fx_bay and @fx_map."
+     }
+    }
+   ]
+  },
+  "comment_count": 216,
+  "like_count": 38673,
+  "view_count": null,
+  "video_view_count": null,
+  "video_play_count": null,
+  "video_duration": null,
+  "has_audio": true,
+  "accessibility_caption": null,
+  "location": null,
+  "usertags": null,
+  "coauthor_producers": [],
+  "sponsor_tags": [
+   {
+    "is_pending": false,
+    "sponsor": {
+     "full_name": "Clock Lab",
+     "id": "9000000000000018",
+     "is_unpublished": false,
+     "pk": "9000000000000018",
+     "profile_pic_url": "https://media.invalid/removed",
+     "username": "fx_clock"
+    }
+   }
+  ],
+  "is_paid_partnership": true,
+  "carousel_media_count": null,
+  "comments_disabled": null,
+  "like_and_view_counts_disabled": false,
+  "user": {
+   "username": "fx_map",
+   "full_name": "Map Society",
+   "is_verified": true,
+   "id": "9000000000000157"
+  },
+  "clips_audio": {
+   "audio_type": "original_sounds",
+   "music_info": null,
+   "original_audio_title": "Original audio",
+   "artist": "fx_map"
+  },
+  "items": []
+ }
+}

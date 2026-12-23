@@ -1,0 +1,117 @@
+{
+ "_fixture": "a constructed info.json of a carousel of 9 images, without media URLs; only the first entry keeps the comments that each entry repeats",
+ "id": "FX_Post_054",
+ "_type": "playlist",
+ "title": "Post by fx_guest_058",
+ "description": "Where did our bows go? 🧵\n\nSay RIBBONS for a color chart. #craft #bows",
+ "uploader": "Demo Desk 👩‍🎨",
+ "channel": "fx_guest_058",
+ "timestamp": 1794504001,
+ "upload_date": "20261112",
+ "like_count": 1837,
+ "comment_count": 365,
+ "webpage_url": "https://www.instagram.com/p/FX_Post_054/",
+ "entries": [
+  {
+   "id": "FX_Post_032",
+   "comments": [
+    {
+     "author": "fx_guest_037",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794579073
+    },
+    {
+     "author": "fx_guest_122",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794576767
+    },
+    {
+     "author": "fx_guest_096",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794576706
+    },
+    {
+     "author": "fx_guest_113",
+     "text": "RIBBONS",
+     "like_count": 0,
+     "timestamp": 1794576582
+    },
+    {
+     "author": "fx_guest_094",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794576578
+    },
+    {
+     "author": "fx_guest_057",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794575792
+    },
+    {
+     "author": "fx_guest_063",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794575758
+    },
+    {
+     "author": "fx_guest_011",
+     "text": "Ribbons 🎀",
+     "like_count": 0,
+     "timestamp": 1794575278
+    },
+    {
+     "author": "fx_guest_067",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794574984
+    },
+    {
+     "author": "fx_guest_026",
+     "text": "RIBBONS",
+     "like_count": 0,
+     "timestamp": 1794574038
+    },
+    {
+     "author": "fx_guest_082",
+     "text": "ribbons",
+     "like_count": 0,
+     "timestamp": 1794573933
+    },
+    {
+     "author": "fx_guest_031",
+     "text": "Ribbons",
+     "like_count": 0,
+     "timestamp": 1794573550
+    }
+   ]
+  },
+  {
+   "id": "FX_Post_029"
+  },
+  {
+   "id": "FX_Post_033"
+  },
+  {
+   "id": "FX_Post_034"
+  },
+  {
+   "id": "FX_Post_027"
+  },
+  {
+   "id": "FX_Post_030"
+  },
+  {
+   "id": "FX_Post_031"
+  },
+  {
+   "id": "FX_Post_035"
+  },
+  {
+   "id": "FX_Post_028"
+  }
+ ]
+}

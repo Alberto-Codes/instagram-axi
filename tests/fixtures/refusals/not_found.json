@@ -1,0 +1,10 @@
+{
+ "_fixture": {
+  "role": "a removed post without cookies: the post page request gives HTTP 404",
+  "built_from": "yt-dlp 2026.10.26: yt_dlp/extractor/instagram.py (InstagramIE._real_extract, the fatal _download_webpage_handle of /p/<shortcode>), yt_dlp/extractor/common.py (_request_webpage: errnote 'Unable to download webpage') and yt_dlp/networking/exceptions.py (HTTPError: 'HTTP Error <status>: <reason>')",
+  "note": "Not a recorded run. No probe of docs/explanation/access-path.md saw this answer. The text is constructed from the downloader source for this case.",
+  "cookies": false
+ },
+ "exit_code": 1,
+ "stderr": "ERROR: [Instagram] FX_Post_064: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+}
